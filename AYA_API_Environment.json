@@ -1,0 +1,51 @@
+{
+	"id": "aya-api-env-2024",
+	"name": "AYA API - Environment",
+	"values": [
+		{
+			"key": "base_url",
+			"value": "http://localhost:8000",
+			"type": "default",
+			"enabled": true,
+			"description": "URL de base de l'API AYA"
+		},
+		{
+			"key": "access_token",
+			"value": "",
+			"type": "secret",
+			"enabled": true,
+			"description": "Token JWT d'authentification (généré automatiquement lors du login)"
+		},
+		{
+			"key": "user_id",
+			"value": "",
+			"type": "default",
+			"enabled": true,
+			"description": "ID de l'utilisateur connecté (généré automatiquement)"
+		},
+		{
+			"key": "user_email",
+			"value": "",
+			"type": "default",
+			"enabled": true,
+			"description": "Email de l'utilisateur connecté (généré automatiquement)"
+		},
+		{
+			"key": "test_user_email",
+			"value": "",
+			"type": "default",
+			"enabled": true,
+			"description": "Email de l'utilisateur de test (pour les scénarios de test)"
+		},
+		{
+			"key": "test_access_token",
+			"value": "",
+			"type": "secret",
+			"enabled": true,
+			"description": "Token JWT pour les tests (généré automatiquement)"
+		}
+	],
+	"_postman_variable_scope": "environment",
+	"_postman_exported_at": "2024-01-15T10:30:00.000Z",
+	"_postman_exported_using": "Postman/10.20.0"
+}
